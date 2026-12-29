@@ -17,6 +17,10 @@
 - Android
 - iOS & watchOS
 
+## Donation
+
+- [爱发电]([https://github.com](https://afdian.com/a/kirifox2525))
+
 ## Stats
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kirifox2525&theme=ocean_dark&animation=rise&name=Kirifox)
