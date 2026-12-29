@@ -19,7 +19,7 @@
 
 ## Donation
 
-- [爱发电]([https://github.com](https://afdian.com/a/kirifox2525))
+[爱发电]([https://github.com](https://afdian.com/a/kirifox2525))
 
 ## Stats
 
