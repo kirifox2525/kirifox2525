@@ -1,8 +1,6 @@
 ## Kira Kira ~
 
-你好，我是 Kirifox ，你可以叫我 雾璃 / 雾玲 ...
-
-不管啦，反正这就是咱的地盘了（bushi
+你好，我是 Kirifox ~
 
 ~~你说这小葱这么可爱什么时候进池子呢...~~ 我错了我是吹丰机啊呼呼呼~
 
@@ -16,7 +14,6 @@
 ## Environments
 
 - Windows
-- Ubuntu (WSL/Hyper-V VM)
 - Android
 - iOS & watchOS
 
