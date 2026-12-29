@@ -19,7 +19,7 @@
 
 ## Donation
 
-[![爱发电](https://img.shields.io/badge/爱发电-支持作者-946CE6?style=for-the-badge)](https://afdian.com/a/kirifox2525)
+[![爱发电](https://img.shields.io/badge/爱发电-Kirifox-946CE6?style=for-the-badge)](https://afdian.com/a/kirifox2525)
 
 ## Stats
 
